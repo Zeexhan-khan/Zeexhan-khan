@@ -57,15 +57,6 @@ Hands-on modules on AWS service models (IaaS/PaaS/SaaS), deployment models, virt
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zeexhan-khan&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zeexhan-khan&theme=github-dark&hide_border=true" alt="GitHub Streak" height="165"/>
-</p>
-
----
-
 ## 🎯 Current Focus
 
 - 🎓 Completing BS Computer Science (Post-ADP) — expected 2027
