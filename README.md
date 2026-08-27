@@ -1,66 +1,84 @@
-# 👋 Hi, I'm Zeeshan Khan!
+<h1 align="center">👋 Hi, I'm Zeeshan Khan</h1>
+<h3 align="center">Computer Science Student · Cloud Computing · Networking · Web Development</h3>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&width=500&lines=Aspiring+Open+Source+Contributor;Learning+Python+%7C+JavaScript+%7C+Git;GSoC+2026+Applicant" alt="Typing SVG" />
-</div>
+<p align="center">
+  <a href="mailto:zeexhanskhan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-informational?style=flat-square" alt="Location"/>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a passionate developer from Pakistan, starting my open source journey. I'm eager to learn new technologies, build real-world solutions, and collaborate with global communities. Currently preparing for **GSoC 2026** and excited to make my first contributions to open source!
+I'm a Computer Science student (BS Post-ADP, 7th Semester) at the **University of Central Punjab, Lahore**, with certified expertise in **cloud computing, networking, and web development**. I hold certifications from **McKinsey & Company, Cisco, and AWS**, and I'm actively looking for CS-related roles in software development, cloud support, networking, technical operations, or IT.
+
+---
+
+## 🎓 Certifications
+
+| Certification | Provider | Year |
+|---|---|---|
+| Forward Program | McKinsey & Company | Jun 2026 |
+| Networking Fundamentals | Cisco Networking Academy | 2025 |
+| Cloud Foundations | AWS | 2025 |
+| WordPress Development | — | 2025 |
 
 ---
 
 ## 🛠️ Skills
 
-<div align="center">
+**Web Development**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+**Programming**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+**Cloud & Networking**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Networking](https://img.shields.io/badge/Networking-Cisco-1BA0D7?style=flat-square)
 
-</div>
+**Tools**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 💼 Featured Projects
+
+### 🚗 E-Fuel — On-Demand Fuel & Mechanics Web Platform
+*Final Year Project (ADP), 2024*
+A service-on-demand platform where users share their live location to request fuel delivery or roadside mechanic help — a ride-hailing model built for vehicle emergencies. Built with HTML, CSS, and a location-based service flow.
+🔗 _Repo link — add after pushing this project_
+
+### 🌐 Portfolio Website
+Personal portfolio with About, Skills, Education, and Contact sections — built with semantic HTML5, CSS3 layouts, and responsive design.
+🔗 _Repo link — add after pushing this project_
+
+### ☁️ AWS Cloud Foundations Practice
+Hands-on modules on AWS service models (IaaS/PaaS/SaaS), deployment models, virtualization, and cloud security fundamentals.
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true" width="400" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=github-dark&hide_border=true" width="400" />
-</div>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Zeexhan-khan&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zeexhan-khan&theme=github-dark&hide_border=true" alt="GitHub Streak" height="165"/>
+</p>
 
 ---
 
 ## 🎯 Current Focus
 
-- 🔍 Exploring open source organizations and "good first issues"
-- 📝 Improving Python and JavaScript skills
-- 🌐 Connecting with developer communities
-- 💻 Making my first pull request
+- 🎓 Completing BS Computer Science (Post-ADP) — expected 2027
+- ☁️ Strengthening AWS & networking skills through hands-on practice
+- 💻 Publishing more real-world web projects on GitHub
+- 📩 Open to CS roles in software development, cloud support, networking, technical operations, or IT
 
 ---
 
-## 📫 Connect With Me
+## 📫 Connect
 
-<div align="center">
-  <a href="mailto:zeexhanskhan@email.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  
-</div>
+📍 Lahore, Pakistan &nbsp;·&nbsp; 📧 [zeexhanskhan@gmail.com](mailto:zeexhanskhan@gmail.com)
 
 ---
 
-<div align="center">
-  <i>Every expert was once a beginner. Excited to learn and grow with open source!</i>
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+<p align="center"><i>Fast learner with a strong technical foundation — always building.</i></p>
